@@ -10,7 +10,8 @@
     "express": "^4.18.1"
   },
   "devDependencies": {
-    "json-server": "^0.16.3"
+    "json-server": "^0.16.3",
+    "json-server-auth": "^2.1.0"
   },
   "version": "1.0.0",
   "description": "1. Run `npm run backend` in the terminal to start the server. 2. Open a second terminal (by clicking the `[+]` icon) and run `npm run frontend` to open a simple page that fetches data from our backend",
